@@ -92,8 +92,8 @@ const HomePage = () => {
 
         return (
             <>
-                {q1 != null && <div className={`"text-6xl sm:text-9xl text-blue-800"}`}>
-                    <div className={`flex mx-auto container justify-center`}>
+                {q1 != null && <div className={`text-6xl sm:text-9xl text-blue-800`}>
+                    <div className={`flex mx-auto  justify-center`}>
                         <div className='text-lg'>{count + 1} 問目</div>
                         <div>{q1.left}</div>
                         <div className='mx-2'>×</div>
@@ -126,7 +126,7 @@ const HomePage = () => {
         return (
 
             <div >
-                {buttondsp && (<button className='bg-green-400 rounded  w-32  px-2 py-4 hover:bg-green-600 hover:text-white duration-300 shadow-lg shadow-gray-400'
+                {buttondsp && (<button className='bg-green-400 rounded  w-24  px-4 py-2 hover:bg-green-600 hover:text-white duration-300 shadow-lg shadow-gray-400'
                     // Start処理
                     onClick={() => {
 
@@ -149,7 +149,6 @@ const HomePage = () => {
                             newRef.current?.handleStart();
                             setCount(count + 1);
                         }
-
                         setEnd(false)
 
                     }}> {isRunning ? "やりなおし" : `${q_count} 問 START`}
@@ -160,15 +159,14 @@ const HomePage = () => {
     }
 
     return (
-        <div className='w-screen mt-6 container min-h-screen'>
-
-            <div className='mx-12 mb-4 flex justify-between '>
+        <div className='mt-6 mx-auto container min-h-screen'>
+            <div className='mx-12 mb-4 flex justify-between'>
                 {createQButton(81)}
                 {createQButton(10)}
                 {createQButton(40)}
 
                 {/* 進むボタン */}
-                {isRunning && (<button className='text-sm bg-sky-400 rounded w-24 whitespace-nowrap px-2 py-4 hover:bg-sky-600 hover:text-white duration-300 shadow-lg shadow-gray-400'
+                {isRunning && (<button className='text-sm bg-sky-400 rounded w-24 whitespace-nowrap px-4 py-2 hover:bg-sky-600 hover:text-white duration-300 shadow-lg shadow-gray-400'
 
                     onClick={() => {
 

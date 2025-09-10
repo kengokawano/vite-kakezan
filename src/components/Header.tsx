@@ -2,8 +2,8 @@
 
 const Header = () => {
     return (
-        <header>
-            <div className=' w-screen text-white px-12 h-11 bg-blue-800 items-center flex justify-between'>
+        <header >
+            <div className='w-screen text-white px-12 h-11 bg-blue-800 items-center flex justify-between'>
 
                 <h1>かけ算チャレンジ</h1>
                 <nav>
